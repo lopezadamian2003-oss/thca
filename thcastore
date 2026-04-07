@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>THCA Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial;
+      background: #0e0e0e;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    .product {
+      border: 1px solid #333;
+      padding: 20px;
+      margin: 20px;
+      border-radius: 10px;
+    }
+    .btn {
+      background: #00c853;
+      padding: 10px 20px;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🔥 Premium THCA Packs</h1>
+
+<div class="product">
+  <h2>OG THCA Flower (3.5g)</h2>
+  <p>$35</p>
+  <a class="btn" href="YOUR_STRIPE_LINK_HERE">Buy Now</a>
+</div>
+
+<div class="product">
+  <h2>Exotic THCA Pack (7g)</h2>
+  <p>$60</p>
+  <a class="btn" href="YOUR_STRIPE_LINK_HERE">Buy Now</a>
+</div>
+
+</body>
+</html>
